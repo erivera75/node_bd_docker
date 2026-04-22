@@ -22,6 +22,10 @@ const Producto = sequelize.define(
       type: DataTypes.TEXT,
       allowNull: true
     },
+     imagen: {
+      type: DataTypes.STRING(200),
+      allowNull: true,
+    },
   },
   {
     // Other model options go here
